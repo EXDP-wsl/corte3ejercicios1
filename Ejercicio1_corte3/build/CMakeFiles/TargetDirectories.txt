@@ -1,0 +1,7 @@
+/mnt/c/Users/USER/Desktop/alse/tareas/a ya/ejercicios1, c3definitivo/Ejercicio1_corte3/build/CMakeFiles/run_underground.dir
+/mnt/c/Users/USER/Desktop/alse/tareas/a ya/ejercicios1, c3definitivo/Ejercicio1_corte3/build/CMakeFiles/run_atm.dir
+/mnt/c/Users/USER/Desktop/alse/tareas/a ya/ejercicios1, c3definitivo/Ejercicio1_corte3/build/CMakeFiles/run_auction.dir
+/mnt/c/Users/USER/Desktop/alse/tareas/a ya/ejercicios1, c3definitivo/Ejercicio1_corte3/build/CMakeFiles/run_meetup.dir
+/mnt/c/Users/USER/Desktop/alse/tareas/a ya/ejercicios1, c3definitivo/Ejercicio1_corte3/build/CMakeFiles/run_clock.dir
+/mnt/c/Users/USER/Desktop/alse/tareas/a ya/ejercicios1, c3definitivo/Ejercicio1_corte3/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/USER/Desktop/alse/tareas/a ya/ejercicios1, c3definitivo/Ejercicio1_corte3/build/CMakeFiles/rebuild_cache.dir
